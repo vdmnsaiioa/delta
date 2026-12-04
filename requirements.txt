@@ -1,0 +1,6 @@
+numpy
+sympy
+matplotlib
+pytest
+pyscf==2.15.1
+pyscf-dispersion
